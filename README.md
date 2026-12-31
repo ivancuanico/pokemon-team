@@ -1,13 +1,14 @@
 # Pokemon Team Builder
 
-A text-based Pokemon team builder for the terminal, written in Python. Look up Pokemon, add them to your team, and keep it between runs.
+A text-based Pokemon team builder for the terminal, written in Python. Look up Pokemon, build your team, and keep it between runs.
 
 ## Features
 
 - Real Pokemon data from [PokeAPI](https://pokeapi.co/)
-- Add by name or Pokedex number
+- Add or remove Pokemon by name or Pokedex number
+- Show your team with each Pokemon's number and types
 - No duplicates, whether you type the name or the number
-- A clear error for unknown Pokemon
+- Clear messages for unknown Pokemon
 - Team saved to `pokemon_team.json` when you quit, and loaded on the next run
 
 ## Requirements
@@ -24,16 +25,17 @@ pip install requests
 python pokemon.py
 ```
 
-## Commands
+## Menu
 
-| Input | Action |
+| Option | Action |
 |---|---|
-| A name, such as `pikachu` | Add that Pokemon |
-| A number, such as `25` | Add the Pokemon with that Pokedex number |
-| `quit` | Save your team and exit |
+| 1 | Add a Pokemon (type a name or number, or `back` to return) |
+| 2 | Remove a Pokemon (by name or number) |
+| 3 | Show your team |
+| 4 | Save and quit |
 
-Always exit with `quit`. Pressing `Ctrl+C` closes the program without saving new Pokemon.
+Always exit with option `4`. Pressing `Ctrl+C` closes the program without saving your changes.
 
 ## Python concepts and libraries used
 
-Classes and objects, dictionaries, loops, API requests, status codes, error handling, and saving data with JSON.
+Classes and objects, functions, lists, dictionaries, loops, API requests, status codes, exception handling, `pathlib`, and saving data with JSON.
